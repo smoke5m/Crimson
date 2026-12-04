@@ -1,0 +1,1 @@
+{"name":"crimson-music","version":"1.0.0","private":true,"description":"Glassmorphism music streaming web app powered by the YouTube IFrame Player API","scripts":{"start":"node server.js"},"engines":{"node":">=18"}}
